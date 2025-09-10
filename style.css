@@ -1,0 +1,188 @@
+* {
+    font-family: "Circe Web", sans-serif;
+}
+
+.navbar-brand {
+    color: #EC1B2E;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.custom_btn {
+    background-color: #EC1B2E;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 14px;
+    border: none;
+}
+
+.navbar-nav,
+.nav-link {
+    font-weight: 700;
+}
+
+.nav-link:hover {
+    color: #EC1B2E;
+    transition: color 0.3 ease;
+}
+
+.navbar-brand {
+    width: 60px;
+    height: 60px;
+}
+
+.nav-underline li {
+    position: relative;
+    transition: color 0.3s ease;
+    list-style: none;
+}
+
+.nav-underline li::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: #EC1B2E;
+    transition: width 0.3s ease;
+}
+
+.nav-underline li:hover {
+    color: #EC1B2E;
+}
+
+.nav-underline li:hover::after {
+    width: 100%;
+}
+
+.carousel-img {
+    width: 1920px;
+    height: 700px;
+}
+
+.bgImg {
+    background: url(./home.png);
+    background-position: center;
+    height: 70vh;
+}
+
+.carousel-item {
+    height: 30vh;
+    margin-top: 20vh;
+    position: relative;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    max-width: 600px;
+}
+
+.carousel-caption h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+.carousel-caption .btn {
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 0;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-size: 60% 60%;
+}
+
+.carousel-control-prev span,
+.carousel-control-next span {
+    background-color: #EC1B2E;
+    padding: 50px;
+    border-radius: 0;
+}
+
+.custom-box {
+    position: relative;
+    padding: 30px;
+    border-left: 5px solid #EC1B2E;
+    border-right: 5px solid #EC1B2E;
+    border-bottom: 5px solid #EC1B2E;
+    max-width: 500px;
+}
+
+/* верхние углы */
+.custom-box::before,
+.custom-box::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    height: 5px;
+    width: 15%;
+    /* длина красной линии сверху */
+    background-color: #EC1B2E;
+}
+
+.custom-box::before {
+    left: 0;
+}
+
+.custom-box::after {
+    right: 0;
+}
+
+.box-txt {
+    margin-top: -45px;
+    margin-left: 50px;
+    font-weight: 800;
+    color: #333333;
+}
+
+.box-p {
+    font-weight: 400;
+    font-size: 18px;
+    color: #333333;
+}
+
+.box-img {
+    width: 200px;
+    height: 200px;
+    margin-top: -250px;
+    opacity: 5%;
+}
+
+.course-txt {
+    text-align: center;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #333333;
+    font-weight: bold;
+}
+
+.rectangle {
+    width: 70px;
+    height: 30px;
+    background-color: #EC1B2E;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.card {
+    border: none;
+}
+
+.card-title {
+    text-align: center;
+    font-weight: bold;
+}
+
+.card-text {
+    text-align: center;
+    width: 266px;
+    height: 68px;
+    font-size: 15px;
+}

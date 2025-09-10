@@ -1,0 +1,100 @@
+* {
+  font-family: "Circe Web", sans-serif;
+}
+
+.navbar-brand {
+  color: #ec1b2e;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.custom_btn {
+  background-color: #ec1b2e;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  border: none;
+}
+
+.navbar-nav,
+.nav-link {
+  font-weight: 700;
+}
+
+.nav-link:hover {
+  color: #ec1b2e;
+  transition: color 0.3 ease;
+}
+
+.navbar-brand {
+  width: 60px;
+  height: 60px;
+}
+
+.nav-underline li {
+  position: relative;
+  transition: color 0.3s ease;
+  list-style: none;
+}
+
+.nav-underline li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #ec1b2e;
+  transition: width 0.3s ease;
+}
+
+.nav-underline li:hover {
+  color: #ec1b2e;
+}
+
+.nav-underline li:hover::after {
+  width: 100%;
+}
+
+.breadcrumb,
+a {
+  font-weight: 400;
+  font-size: 14px;
+  border: none;
+  text-decoration: none;
+  color: #333333;
+}
+
+.home-txt {
+  font-weight: 800;
+  font-size: 48px;
+  text-align: center;
+  color: #333333;
+}
+
+.home-p {
+  text-align: center;
+  font-weight: 400;
+  font-size: 16px;
+  color: #333333;
+}
+
+.levels-h3 {
+  font-weight: 700;
+  font-size: 24px;
+  color: #333333;
+}
+
+.p-txt {
+    text-align: center;
+    font-weight: 400;
+    font-size: 16px;
+    color: #333333;
+}
+
+.p-txt2 {
+    text-align: center;
+    font-weight: 400;
+    font-size: 16px;
+    color: #333333;
+}
